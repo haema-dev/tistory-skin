@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <information>
+    <name>Haema Log</name>
+    <version>1.0</version>
+    <description><![CDATA[개발 블로그를 위한 미니멀 스킨. 다크 모드, 자동 목차, 읽기 진행 바, 3:2 썸네일 목록, GitHub 연동.]]></description>
+    <license><![CDATA[개인 블로그 용도로 자유롭게 수정해서 사용하세요.]]></license>
+  </information>
+  <author>
+    <name><![CDATA[Haema Log]]></name>
+    <homepage><![CDATA[]]></homepage>
+    <email><![CDATA[]]></email>
+  </author>
+  <default>
+    <recentEntries>5</recentEntries>
+    <recentComments>5</recentComments>
+    <recentTrackbacks>5</recentTrackbacks>
+    <itemsOnGuestbook>10</itemsOnGuestbook>
+    <tagsInCloud>24</tagsInCloud>
+    <sortInCloud>3</sortInCloud>
+    <expandComment>0</expandComment>
+    <expandTrackback>0</expandTrackback>
+    <lengthOfRecentNotice>30</lengthOfRecentNotice>
+    <lengthOfRecentEntry>40</lengthOfRecentEntry>
+    <lengthOfRecentComment>30</lengthOfRecentComment>
+    <lengthOfRecentTrackback>30</lengthOfRecentTrackback>
+    <lengthOfLink>30</lengthOfLink>
+    <showListOnCategory>1</showListOnCategory>
+    <showListOnArchive>1</showListOnArchive>
+    <commentMessage>
+      <none><![CDATA[댓글]]></none>
+      <single><![CDATA[댓글 1]]></single>
+    </commentMessage>
+    <trackbackMessage>
+      <none><![CDATA[트랙백]]></none>
+      <single><![CDATA[트랙백 1]]></single>
+    </trackbackMessage>
+    <tree>
+      <color>333333</color>
+      <bgColor>ffffff</bgColor>
+      <activeColor>000000</activeColor>
+      <activeBgColor>eeeeee</activeBgColor>
+      <labelLength>30</labelLength>
+      <showValue>1</showValue>
+    </tree>
+    <contentWidth>760</contentWidth>
+    <entriesOnPage>10</entriesOnPage>
+    <entriesOnList>10</entriesOnList>
+  </default>
+  <variables>
+    <variablegroup name="기본">
+      <variable>
+        <name>accent</name>
+        <label><![CDATA[포인트 색상]]></label>
+        <description><![CDATA[링크, 카테고리, 목차 강조에 쓰이는 색이에요.]]></description>
+        <type>SELECT</type>
+        <option><![CDATA[[{"name":"navy","label":"네이비","value":"accent-navy"},{"name":"teal","label":"민트","value":"accent-teal"},{"name":"violet","label":"바이올렛","value":"accent-violet"},{"name":"orange","label":"오렌지","value":"accent-orange"}]]]></option>
+        <value><![CDATA[accent-navy]]></value>
+      </variable>
+      <variable>
+        <name>logoImage</name>
+        <label><![CDATA[로고 이미지]]></label>
+        <description><![CDATA[비워 두면 블로그 이름이 글자로 표시돼요. (권장 높이 56px)]]></description>
+        <type>IMAGE</type>
+        <option><![CDATA[]]></option>
+        <value><![CDATA[]]></value>
+      </variable>
+      <variable>
+        <name>footerText</name>
+        <label><![CDATA[푸터 문구]]></label>
+        <description><![CDATA[비워 두면 "© 블로그 이름"으로 표시돼요.]]></description>
+        <type>STRING</type>
+        <option><![CDATA[]]></option>
+        <value><![CDATA[]]></value>
+      </variable>
+    </variablegroup>
+    <variablegroup name="프로필">
+      <variable>
+        <name>githubUser</name>
+        <label><![CDATA[GitHub 아이디]]></label>
+        <description><![CDATA[주소가 아니라 아이디만 입력하세요. (예: octocat) 비워 두면 GitHub 버튼과 잔디가 숨겨져요.]]></description>
+        <type>STRING</type>
+        <option><![CDATA[]]></option>
+        <value><![CDATA[]]></value>
+      </variable>
+    </variablegroup>
+  </variables>
+</skin>
